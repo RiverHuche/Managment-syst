@@ -1,0 +1,48 @@
+Notes de Cours - Semestre 4 - Management Avancé des SI
+
+Différence fondamentale entre numérisation et digitalisation : la numérisation transforme l'analogique en numérique, tandis que la digitalisation est une mutation organisationnelle axée sur la collaboration.
+
+Évolution historique des SI : des outils de gestion routinière des années 90 aux systèmes de partage des savoirs post-2010.
+
+Le terme "digital" évoque la métaphore de la "prise en main" des technologies par les utilisateurs finaux. #1 L'alignement stratégique (AS) consiste à mettre en cohérence la stratégie d'entreprise avec la stratégie SI pour soutenir la performance. Pour TCF, les domaines à appréhender incluent l'adéquation entre l'évolution du métier vers le conseil et les nouveaux outils collaboratifs (Web CRM, SaaS) , ainsi que l'harmonisation des processus métiers internes avec les flux automatisés du Web.
+
+LLL
+    L'alignement stratégique des SI (Venkatraman) : indispensable pour la performance.
+
+    L’ERP comme colonne vertébrale de l'entreprise : intégration des données, unicité de l'information. SAP reste le leader du marché B-to-B.
+
+    Analyse des flux : ne pas confondre le processus "prescrit" (ce qui devrait être) et le processus "réel" (ce qui se passe vraiment). #un Le Process Mining est une discipline de gestion qui utilise les journaux d'événements (logs) des systèmes d'information pour extraire des connaissances, visualiser les processus réels et analyser leur conformité par rapport aux modèles théoriques.
+
+    Importance de l'IA dans l'audit moderne : passage d'un audit par échantillonnage à un audit exhaustif des données.
+
+    Concept de "Digital Twin" de l'organisation : reproduire virtuellement le fonctionnement de l'entreprise grâce aux données de transaction.
+
+    Les trois types de Process Mining : Découverte (Discovery), Conformité (Conformance), et Amélioration (Enhancement). #deux Les principales solutions de Process Mining incluent Celonis (utilisée par Lee-4-Shon), ainsi que SAP Signavio, UIPath Process Mining, Fluxicon Disco et IBM Process Mining.
+
+    Indicateurs Clés de Performance (KPI) : Temps de traversée (Throughput time), taux d'automatisation, et taux de conformité.
+
+    Analyse des "bottlenecks" (goulots d'étranglement) : identifier où le flux ralentit.
+
+    Le cycle Purchase-to-Pay (P2P) : Demande d'achat -> Commande -> Réception -> Facture -> Paiement. #trois Pour l'auditeur, les avantages sont une visibilité totale sur 100% des transactions, la détection automatique des violations de conformité et un gain de temps considérable. Les inconvénients résident dans la dépendance à la qualité des logs (données d'entrée), le coût des licences logicielles et la nécessité de compétences techniques poussées en IA et data science.
+
+    Shadow IT : quand les utilisateurs contournent le SI officiel. Le Process Mining permet de le détecter.
+
+    L'IA générative et prédictive appliquée aux processus : anticiper les retards de livraison fournisseurs.
+
+    Évolution du métier d'auditeur : il devient un "Data Auditor". #4 Ces solutions modifient le périmètre de l'auditeur en passant d'une vérification ponctuelle à une surveillance continue (Continuous Auditing). L'environnement numérique s'élargit car l'auditeur doit désormais se connecter directement aux bases de données ERP (comme SAP) et maîtriser des outils analytiques complexes pour identifier les "root causes" ou causes profondes des écarts.
+
+    Standard BPMN 2.0 : symboles pour les événements (cercles), activités (rectangles) et passerelles (losanges).
+
+    Flux de messages vs flux de séquence.
+
+    Maîtrise du processus Purchase-to-Pay chez Lee-4-Shon : enjeux de contrôle des coûts. #5 Processus P2P Lee-4-Shon (BPMN) : [Événement de début] -> (Créer Demande d'achat) -> (Créer Poste de commande) -> (Envoyer Commande au fournisseur) -> (Enregistrer Entrée de marchandises) -> (Enregistrer Facture) -> (Paiement) -> [Événement de fin].
+
+    Analyse de la Copie d'écran 4 (P2P réel) : volume de 570 000 commandes et valeur nette de 1,17 milliard d'euros.
+
+    Analyse de la Copie d'écran 5 (Automatisation) : volume global de 1,12 million de commandes pour 2,16 milliards d'euros.
+
+    Calcul des délais : attention à bien additionner les durées entre chaque étape du graphe de flux. #6 Selon la Copie d'écran 4, le délai entre la création de la demande d'achat et l'enregistrement de la facture est de 20,4 jours (somme des délais intermédiaires du flux réel). Pour la Copie d'écran 5, ce délai est représenté globalement dans les indicateurs de performance du cycle automatisé.
+
+    Clôture du semestre 4 : révisions sur la gouvernance des SI.
+
+    Dernière note : vérifier les taux de conformité de 56% sur Celonis.
